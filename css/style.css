@@ -1,0 +1,579 @@
+:root {
+  --bs-primary: #3dcc35;
+  --bs-primary-rgb: 61, 204, 53;
+  --bs-body-bg: #e9dec9;
+  --bs-body-color: #173f27;
+  --bs-border-radius: 0.45rem;
+  --cream: #e9dec9;
+  --green: #1e4b2e;
+  --deep-green: #173f27;
+  --fresh-green: #3dcc35;
+  --soft-green: #8cc182;
+  --ink: #111;
+}
+
+* {
+  letter-spacing: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--deep-green);
+  font-family: "Segoe UI", Arial, sans-serif;
+  min-width: 320px;
+}
+
+.skip-link {
+  background: #fff;
+  color: var(--deep-green);
+  left: 1rem;
+  padding: 0.65rem 1rem;
+  position: absolute;
+  top: -4rem;
+  z-index: 20;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.site-header {
+  background: var(--cream);
+}
+
+.navbar {
+  min-height: 130px;
+}
+
+.brand,
+.footer-brand {
+  align-items: center;
+  color: var(--deep-green);
+  display: inline-flex;
+  font-size: clamp(1.4rem, 2.4vw, 2.3rem);
+  font-weight: 700;
+  gap: 0.8rem;
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.brand-leaf,
+.footer-leaf {
+  flex: 0 0 auto;
+  height: clamp(3rem, 5vw, 4.4rem);
+  object-fit: contain;
+  width: clamp(3rem, 5vw, 4.4rem);
+}
+
+.navbar-nav {
+  gap: clamp(0.6rem, 2.4vw, 2.2rem);
+}
+
+.nav-link {
+  color: var(--deep-green);
+  font-size: clamp(1rem, 2.1vw, 2rem);
+  padding-inline: 0 !important;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+  color: var(--deep-green);
+  text-decoration: underline;
+  text-underline-offset: 0.35rem;
+}
+
+.navbar-toggler {
+  border: 0;
+  color: var(--deep-green);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.15rem rgba(30, 75, 46, 0.3);
+}
+
+.hero-section {
+  background: var(--green);
+  color: #fff;
+  padding: clamp(3.2rem, 8vw, 7rem) 0;
+}
+
+.hero-section h1 {
+  font-size: clamp(2rem, 5vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.18;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.hero-copy {
+  font-size: clamp(1.35rem, 3vw, 2.6rem);
+  line-height: 1.2;
+  margin-bottom: clamp(2.6rem, 5vw, 4rem);
+}
+
+.btn {
+  border-radius: 0.35rem;
+  font-size: clamp(1rem, 1.8vw, 1.45rem);
+  line-height: 1.1;
+  padding: 0.8rem 1.8rem;
+}
+
+.btn-lg {
+  padding: 1.1rem 2rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--fresh-green);
+  --bs-btn-border-color: var(--fresh-green);
+  --bs-btn-hover-bg: #31b92d;
+  --bs-btn-hover-border-color: #31b92d;
+  --bs-btn-active-bg: #249d23;
+  --bs-btn-active-border-color: #249d23;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--deep-green);
+  --bs-btn-border-color: var(--deep-green);
+  --bs-btn-hover-bg: var(--green);
+  --bs-btn-hover-border-color: var(--green);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--green);
+  --bs-btn-active-border-color: var(--green);
+  --bs-btn-active-color: #fff;
+}
+
+.btn-outline-primary.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+
+.photo-slot {
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05)),
+    repeating-linear-gradient(45deg, rgba(30, 75, 46, 0.16) 0 12px, rgba(30, 75, 46, 0.06) 12px 24px),
+    #d8ceb8;
+  border: 1px solid rgba(23, 63, 39, 0.35);
+  color: rgba(23, 63, 39, 0.72);
+  display: flex;
+  font-weight: 700;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.site-photo {
+  display: block;
+  object-fit: cover;
+}
+
+.hero-photo {
+  aspect-ratio: 1.1 / 1;
+  max-height: 450px;
+  width: 100%;
+}
+
+.section-title {
+  color: var(--deep-green);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.benefits-section,
+.home-menu-preview,
+.values-section,
+.about-visit,
+.reservation-details,
+.reservation-note,
+.menu-note {
+  padding: clamp(2rem, 4vw, 3.5rem) 0;
+}
+
+.benefit-icon {
+  color: #31c431;
+  font-size: clamp(2.2rem, 4.8vw, 4rem);
+  margin-bottom: 1rem;
+}
+
+.benefits-section h3,
+.mini-card h3,
+.values-section h2 {
+  font-size: clamp(1.2rem, 2.4vw, 2rem);
+  font-weight: 500;
+}
+
+.small-photo {
+  aspect-ratio: 1.6 / 1;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.mini-card {
+  text-align: center;
+}
+
+.page-hero {
+  background: var(--green);
+  color: #fff;
+  padding: clamp(2.8rem, 6vw, 4.3rem) 1rem;
+}
+
+.page-hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.page-hero p {
+  font-size: clamp(1.35rem, 3vw, 2.35rem);
+  margin: 0;
+}
+
+.menu-filters {
+  padding: clamp(1.5rem, 3vw, 3rem) 0;
+}
+
+.menu-grid {
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
+}
+
+.menu-card {
+  color: var(--ink);
+  text-align: center;
+}
+
+.menu-photo {
+  aspect-ratio: 1.35 / 1;
+  border-radius: 0.45rem;
+  margin-bottom: 1.1rem;
+  width: 100%;
+}
+
+.menu-card h3 {
+  color: var(--deep-green);
+  font-size: clamp(1.15rem, 2vw, 1.6rem);
+  font-weight: 500;
+}
+
+.menu-card p {
+  font-size: clamp(0.95rem, 1.6vw, 1.25rem);
+  min-height: 3.5rem;
+}
+
+.menu-card strong {
+  display: block;
+  font-size: clamp(1rem, 1.8vw, 1.35rem);
+  font-weight: 500;
+}
+
+.about-story {
+  padding: clamp(2.5rem, 6vw, 5rem) 0;
+}
+
+.about-story h2,
+.about-visit h2,
+.reservation-details h2,
+.reservation-note h2,
+.menu-note h2 {
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  font-weight: 700;
+}
+
+.about-story p,
+.about-visit p,
+.values-section p,
+.reservation-details p,
+.reservation-note p,
+.menu-note p {
+  color: #1d5a24;
+  font-size: clamp(1.05rem, 2vw, 1.45rem);
+}
+
+.about-photo {
+  aspect-ratio: 1.5 / 1;
+  width: 100%;
+}
+
+.reservation-panel {
+  background: var(--green);
+  color: #fff;
+}
+
+.reservation-photo {
+  border: 0;
+  height: 100%;
+  min-height: 560px;
+  width: 100%;
+}
+
+.reservation-copy {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(2rem, 5vw, 4rem);
+}
+
+.reservation-copy h1 {
+  font-size: clamp(2.1rem, 3.4vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.reservation-copy p {
+  font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+  margin-bottom: 1.4rem;
+}
+
+.reservation-form-wrap {
+  align-items: center;
+  display: flex;
+  padding: clamp(2rem, 4vw, 3rem);
+}
+
+.reservation-form {
+  background: var(--cream);
+  border-radius: 0.7rem;
+  padding: clamp(1.3rem, 3vw, 2rem);
+  width: 100%;
+}
+
+.form-control {
+  background: var(--cream);
+  border: 1px solid var(--deep-green);
+  border-radius: 0.45rem;
+  color: var(--deep-green);
+  font-size: clamp(1.1rem, 2vw, 1.55rem);
+  min-height: 56px;
+}
+
+.form-control::placeholder {
+  color: var(--deep-green);
+  opacity: 1;
+}
+
+.site-footer {
+  background: var(--green);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  padding: 1.6rem 0 0.8rem;
+}
+
+.site-footer h2 {
+  font-size: clamp(1.05rem, 1.8vw, 1.4rem);
+  font-weight: 700;
+  margin-bottom: 0.9rem;
+}
+
+.site-footer p,
+.site-footer address,
+.footer-links {
+  font-size: clamp(0.95rem, 1.6vw, 1.3rem);
+  line-height: 1.25;
+}
+
+.footer-brand {
+  color: #fff;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  margin-bottom: 1rem;
+}
+
+.footer-leaf {
+  height: clamp(2.4rem, 4vw, 3.4rem);
+  width: clamp(2.4rem, 4vw, 3.4rem);
+}
+
+.footer-links,
+.social-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links a,
+.site-footer address a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-links a:focus,
+.site-footer address a:hover,
+.site-footer address a:focus {
+  text-decoration: underline;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.social-links a {
+  align-items: center;
+  color: #fff;
+  display: inline-flex;
+  font-size: clamp(1.4rem, 2.3vw, 1.8rem);
+  height: 44px;
+  justify-content: center;
+  text-decoration: none;
+  width: 44px;
+}
+
+.copyright {
+  font-weight: 700;
+  margin: 1rem 0 0;
+  text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  .navbar {
+    min-height: 130px;
+  }
+
+  .brand {
+    font-size: 1.45rem;
+  }
+
+  .brand-leaf {
+    height: 3.6rem;
+    width: 3.6rem;
+  }
+
+  .navbar-collapse {
+    padding: 0 0 1rem 4.8rem;
+  }
+
+  .nav-link {
+    font-size: 0.95rem;
+    line-height: 1.2;
+    padding-block: 0.1rem !important;
+  }
+
+  .hero-section {
+    padding: 5rem 0 3rem;
+  }
+
+  .hero-section .row {
+    position: relative;
+  }
+
+  .hero-section h1 {
+    max-width: 13rem;
+  }
+
+  .hero-copy {
+    max-width: 13rem;
+  }
+
+  .hero-photo {
+    height: 220px;
+    max-width: 46%;
+    position: absolute;
+    right: 0;
+    top: 6.5rem;
+  }
+
+  .natural-benefit {
+    display: none;
+  }
+
+  .home-menu-preview {
+    display: none;
+  }
+
+  .page-hero {
+    padding: 2.6rem 0;
+  }
+
+  .page-hero h1 {
+    margin-bottom: 1.3rem;
+  }
+
+  .menu-filters .btn {
+    font-size: 1.3rem;
+    padding: 0.65rem 0.2rem;
+  }
+
+  .menu-card {
+    align-items: stretch;
+    border: 1px solid var(--deep-green);
+    border-radius: 0.7rem;
+    display: flex;
+    min-height: 152px;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .menu-photo {
+    border: 0;
+    border-radius: 0;
+    flex: 0 0 34%;
+    margin: 0;
+  }
+
+  .menu-card-body {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.8rem;
+  }
+
+  .menu-card p {
+    font-size: 0.85rem;
+    min-height: auto;
+  }
+
+  .reservation-panel {
+    background: var(--cream);
+  }
+
+  .reservation-copy {
+    align-items: center;
+    background: var(--green);
+    text-align: center;
+  }
+
+  .reservation-copy h1 {
+    margin-bottom: 0.5rem;
+  }
+
+  .reservation-copy p {
+    margin-bottom: 0.35rem;
+  }
+
+  .reservation-form-wrap {
+    padding: 1.4rem 2rem 2rem;
+  }
+
+  .reservation-form {
+    padding: 0;
+  }
+
+  .site-footer {
+    padding: 1rem 1.25rem 1.4rem;
+  }
+
+  .site-footer .row > div:nth-child(2),
+  .site-footer .row > div:nth-child(3) {
+    display: none;
+  }
+
+  .site-footer .row {
+    align-items: center;
+  }
+
+  .social-links {
+    justify-content: flex-end;
+  }
+
+  .copyright {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+}
